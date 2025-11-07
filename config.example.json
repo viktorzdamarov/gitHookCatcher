@@ -1,0 +1,15 @@
+{
+  "port": 3000,
+  "secret": "",
+  "repositories": {
+    "/webhook/repo1": {
+      "path": "/home/user/repositories/repo1",
+      "branch": "main"
+    },
+    "/webhook/repo2": {
+      "path": "/home/user/repositories/repo2",
+      "branch": "develop"
+    }
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "name": "githook-catcher",
+  "version": "1.0.0",
+  "description": "Node.js server for receiving GitHub webhooks and auto-pulling repositories",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "github",
+    "webhook",
+    "git",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
